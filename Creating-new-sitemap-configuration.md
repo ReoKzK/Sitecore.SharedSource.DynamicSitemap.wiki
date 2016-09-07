@@ -1,3 +1,5 @@
+Every sitemap need to have configuration in Sitecore. Follow these steps to create new sitemap configuration.
+
 1. Go to `/sitecore/system/Modules/Dynamic Sitemap XML` branch in Sitecore
 
 2. Create there new item based on template **General Configuration**. Name of this item must be equal to site name in Web.config. By default there is an item with name Website
@@ -13,20 +15,18 @@
  * **Default Change Frequency** – value that will be used by default for element <changefreq>. If this field is empty – that element won’t be added.
  * **Default Priority** - value that will be used by default for element <priority>. If this field is empty – that element won’t be added.
 
-4.	Beneath General Configuration item we can specify additional configurations:
-a.	Change Frequency Definitions – these are definitions for specifying <changefreq> element. There are two types of definition:
- 
-i.	Change Frequency For Items – here we can specify which items will have selected change frequency value:
- 
+4. Beneath **General Configuration** item we can specify additional configurations:
 
-ii.	Change Frequency For Templates – here we can specify which templates will have selected change frequency value:
+**Change Frequency Definitions** – these are definitions for specifying `<changefreq>` element. There are two types of definition:
  
+  * **Change Frequency For Items** – here we can specify which items will have selected change frequency value
 
-b.	Priority Definitions – similarly to change frequency, we can specify definitions for <priority> element. There are two types of definition:
+  * **Change Frequency For Templates** – here we can specify which templates will have selected change frequency value:
+ 
+**Priority Definitions** – similarly to change frequency, we can specify definitions for `<priority>` element. There are two types of definition
 
  
-i.	Priority For Items - here we can specify which items will have selected priority value:
+  * **Priority For Items** - here we can specify which items will have selected priority value
  
-
-ii.	Priority For Templates - here we can specify which templates will have selected priority value:
+  * **Priority For Templates** - here we can specify which templates will have selected priority value
 
