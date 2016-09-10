@@ -1,4 +1,3 @@
-# Specifying your own logic
 You can override all methods of class DynamicSitemapGenerator. 
 
 Main method which processes all items is:
