@@ -1,5 +1,9 @@
 ##Installation:
 - Install zip package using Sitecore Package Installer
+- Publish website or just necessary items with subitems:
+ - `/sitecore/templates/Branches/Dynamic Sitemap XML`
+ - `/sitecore/templates/Dynamic Sitemap XML`
+ - `/sitecore/system/Modules/Dynamic Sitemap XML`
 	
 ##Configuration:
 - Dynamic Sitemap XML provides Sitecore.SharedSource.DynamicSitemap.config configuration file installed in /App_Config/Include directory.
