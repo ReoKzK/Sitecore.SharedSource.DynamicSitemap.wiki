@@ -6,7 +6,7 @@
  - `/sitecore/system/Modules/Dynamic Sitemap XML`
 	
 ##Configuration:
-- Dynamic Sitemap XML provides Sitecore.SharedSource.DynamicSitemap.config configuration file installed in /App_Config/Include directory.
+- Dynamic Sitemap XML provides `Sitecore.SharedSource.DynamicSitemap.config` configuration file, installed in `/App_Config/Include directory`.
 
 ###Setting that can be specified there:
 - **sitemapConfigurationOutputFolder** - folder where will be generated sitemap xml files
