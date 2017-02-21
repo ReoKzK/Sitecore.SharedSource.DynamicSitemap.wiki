@@ -6,9 +6,11 @@
  - `/sitecore/system/Modules/Dynamic Sitemap XML`
 
 ##NuGet feed:
-NuGet feed is available and it contains the sitemap dll. Might be useful for creating your own logic (see: Items processors)
+NuGet feed is available and it contains the sitemap dll. Might be useful for creating your own logic (see: Items processors in Specifying your own logic)
 
-`Install-Package Sitecore.SharedSource.DynamicSitemap `
+```
+Install-Package Sitecore.SharedSource.DynamicSitemap 
+```
 
 ##Configuration:
 - Dynamic Sitemap XML provides `Sitecore.SharedSource.DynamicSitemap.config` configuration file, installed in `/App_Config/Include` directory.
