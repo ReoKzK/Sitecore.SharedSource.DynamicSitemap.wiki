@@ -4,7 +4,7 @@ Every sitemap need to have configuration in Sitecore. Follow these steps to crea
 
 2. Create there new item based on template **General Configuration**. Name of this item must be equal to site name in Web.config. By default there is an item with name Website
 
-![Configurations](https://raw.githubusercontent.com/reokzk/Sitecore.SharedSource.DynamicSitemap/master/Documentation/Images/Configuration 1.png?raw=true)
+![Configurations](https://raw.githubusercontent.com/reokzk/Sitecore.SharedSource.DynamicSitemap/master/Documentation/Images/Configuration%201.png?raw=true)
 
 3. In this item we can configure several things:
  * **Search Engines** – engines to which sitemap will be sent
